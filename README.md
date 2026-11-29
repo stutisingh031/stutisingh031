@@ -1,11 +1,11 @@
 <div align="center"><img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,35:262F3D,70:4B5563,100:D1D5DB&height=220&section=header&text=STUTI%20SINGH&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20AI&descSize=16&descAlignY=58"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:4169E1,70:7B2FF7,100:D946EF&height=220&section=header&text=STUTI%20SINGH&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20AI&descSize=16&descAlignY=58"
   width="100%"
   alt="Stuti Singh — Java Full Stack, Generative AI and Agentic AI Engineer"
 />
 <a href="https://readme-typing-svg.demolab.com">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=4B5563&center=true&vCenter=true&width=760&lines=Java+Full+Stack+Developer;Generative+AI+Engineer;RAG+%7C+LLMs+%7C+Multi-Agent+Systems;Building+intelligent+enterprise+solutions"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=3978F6&center=true&vCenter=true&width=760&lines=Java+Full+Stack+Developer;Generative+AI+Engineer;RAG+%7C+LLMs+%7C+Multi-Agent+Systems;Building+intelligent+enterprise+solutions"
     alt="Animated introduction"
   />
 </a><p>
@@ -170,4 +170,4 @@ Programming Languages
 
 📫 How to reach me: <a href="mailto:stutisingh0331@gmail.com">stutisingh0331@gmail.com</a>
 </div><div align="center">Building robust applications with Java. Creating intelligent solutions with Generative AI.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:374151,100:9CA3AF&height=100&section=footer" width="100%" alt="Blue and purple wave footer"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:4169E1,70:7B2FF7,100:D946EF&height=100&section=footer" width="100%" alt="Blue and purple wave footer"/></div>
