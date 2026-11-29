@@ -1,7 +1,7 @@
 <div align="center"><img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,45:4F46E5,100:C026D3&height=190&section=header&text=Stuti%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Full%20Stack%20%7C%20Generative%20AI%20Engineer&descSize=17&descAlignY=58"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:4169E1,70:7B2FF7,100:D946EF&height=220&section=header&text=STUTI%20SINGH&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20AI&descSize=16&descAlignY=58"
   width="100%"
-  alt="Stuti Singh — Java Full Stack and Generative AI Engineer"
+  alt="Stuti Singh — Java Full Stack, Generative AI and Agentic AI Engineer"
 />
 <a href="https://readme-typing-svg.demolab.com">
   <img
@@ -107,16 +107,54 @@ Programming Languages
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
   <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow"/>
 </p>
-</div>📫 Let's Connect
-<div align="center"><a href="https://www.linkedin.com/in/stuti-singh-13766720b/" target="_blank" rel="noopener noreferrer">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/Stutisingh0123/" target="_blank" rel="noopener noreferrer">
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="48" height="48" alt="LeetCode"/>
-</a>
-
-
-📫 How to reach me: <a href="mailto:stutisingh0331@gmail.com">stutisingh0331@gmail.com</a>
-</div><div align="center">Building robust applications with Java. Creating intelligent solutions with Generative AI.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,45:4F46E5,100:C026D3&height=100&section=footer" width="100%" alt="Blue and purple wave footer"/></div>
+</div>🚀 Featured Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Multi-Agent NL-to-SQL Analytics System</h3>
+      <p>Built a conversational analytics platform that converts natural-language questions into SQL queries and visual insights.</p>
+      <p><strong>Tech:</strong> Azure AI Foundry · OpenAI · PostgreSQL · FastMCP · Multi-Agent AI · RBAC</p>
+      <p><strong>Highlights:</strong></p>
+      <ul>
+        <li>Designed a 5-agent pipeline for intent classification, schema selection, SQL generation, execution, and visualization.</li>
+        <li>Achieved <strong>90% end-to-end accuracy</strong>.</li>
+        <li>Self-healing SQL retries reduced query errors by <strong>30%</strong>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎧 Contact Center Agent Assist</h3>
+      <p>Created an AI-powered workflow that turns customer conversations into structured ServiceNow support tickets.</p>
+      <p><strong>Tech:</strong> AWS Bedrock · Claude · Amazon Transcribe · AWS Lambda · DynamoDB · ServiceNow</p>
+      <p><strong>Highlights:</strong></p>
+      <ul>
+        <li>Automated transcription, information extraction, and ticket creation.</li>
+        <li>Reduced ticket generation time by <strong>50%</strong>.</li>
+        <li>Saved approximately <strong>13 hours of manual effort each week</strong>.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 Multi-Modal RAG Chat Application</h3>
+      <p>Developed an enterprise RAG platform for intelligent analysis and conversational exploration of M&amp;A documents.</p>
+      <p><strong>Tech:</strong> Microservices · Azure AI Search · Embeddings · Redis · Celery · Agentic AI</p>
+      <p><strong>Highlights:</strong></p>
+      <ul>
+        <li>Built document ingestion, chunking, embedding, and retrieval workflows.</li>
+        <li>Achieved <strong>85–90% grounded response accuracy</strong>.</li>
+        <li>Delivered <strong>25% cost savings</strong> with semantic caching and improved report generation speed by <strong>60%</strong>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏦 Government Savings Plan Platform</h3>
+      <p>Contributed to an enterprise financial platform with Java backend services and AI-powered plan information retrieval.</p>
+      <p><strong>Tech:</strong> Java · Spring Boot · Angular · PostgreSQL · LangChain4j · REST APIs · JUnit · Mockito</p>
+      <p><strong>Highlights:</strong></p>
+      <ul>
+        <li>Developed backend modules, REST APIs, validation pipelines, and chatbot capabilities.</li>
+        <li>Reduced platform data errors by <strong>17%</strong>.</li>
+        <li>Improved release visibility by <strong>35%</strong>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
