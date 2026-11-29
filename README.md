@@ -97,6 +97,7 @@ Programming Languages
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/><br/><sub><strong>GitHub</strong></sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=jenkins" height="48" alt="Jenkins"/><br/><sub><strong>Jenkins</strong></sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=idea" height="48" alt="IntelliJ IDEA"/><br/><sub><strong>IntelliJ IDEA</strong></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=eclipse" height="48" alt="Eclipse IDE"/><br/><sub><strong>Eclipse IDE</strong></sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code"/><br/><sub><strong>VS Code</strong></sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman"/><br/><sub><strong>Postman</strong></sub></td>
   </tr>
@@ -157,4 +158,16 @@ Programming Languages
       </ul>
     </td>
   </tr>
-</table>
+</table>📫 Let's Connect
+<div align="center"><a href="https://www.linkedin.com/in/stuti-singh-13766720b/" target="_blank" rel="noopener noreferrer">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://leetcode.com/u/Stutisingh0123/" target="_blank" rel="noopener noreferrer">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="48" height="48" alt="LeetCode"/>
+</a>
+
+
+📫 How to reach me: <a href="mailto:stutisingh0331@gmail.com">stutisingh0331@gmail.com</a>
+</div><div align="center">Building robust applications with Java. Creating intelligent solutions with Generative AI.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:4169E1,70:7B2FF7,100:D946EF&height=100&section=footer" width="100%" alt="Blue and purple wave footer"/></div>
