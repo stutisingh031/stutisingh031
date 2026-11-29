@@ -1,5 +1,5 @@
 <div align="center"><img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:4169E1,70:7B2FF7,100:D946EF&height=220&section=header&text=STUTI%20SINGH&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20AI&descSize=16&descAlignY=58"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,35:262F3D,70:4B5563,100:D1D5DB&height=220&section=header&text=STUTI%20SINGH&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=JAVA%20FULL%20STACK%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20AI&descSize=16&descAlignY=58"
   width="100%"
   alt="Stuti Singh — Java Full Stack, Generative AI and Agentic AI Engineer"
 />
