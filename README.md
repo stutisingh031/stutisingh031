@@ -5,7 +5,7 @@
 />
 <a href="https://readme-typing-svg.demolab.com">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=3978F6&center=true&vCenter=true&width=760&lines=Java+Full+Stack+Developer;Generative+AI+Engineer;RAG+%7C+LLMs+%7C+Multi-Agent+Systems;Building+intelligent+enterprise+solutions"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1800&pause=400&color=3978F6&center=true&vCenter=true&width=760&lines=Generative+AI+Engineer;Java+Full+Stack+Developer;RAG+%7C+LLMs+%7C+Multi-Agent+Systems;Building+intelligent+enterprise+solutions"
     alt="Animated introduction"
   />
 </a><p>
@@ -165,9 +165,6 @@ Programming Languages
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://leetcode.com/u/Stutisingh0123/" target="_blank" rel="noopener noreferrer">
   <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="48" height="48" alt="LeetCode"/>
-</a>
-
-
-📫 How to reach me: <a href="mailto:stutisingh0331@gmail.com">stutisingh0331@gmail.com</a>
+</a>📫 How to reach me: <a href="mailto:stutisingh0331@gmail.com">stutisingh0331@gmail.com</a>
 </div><div align="center">Building robust applications with Java. Creating intelligent solutions with Generative AI.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:4169E1,70:7B2FF7,100:D946EF&height=100&section=footer" width="100%" alt="Blue and purple wave footer"/></div>
